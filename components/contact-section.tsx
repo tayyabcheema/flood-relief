@@ -28,11 +28,9 @@ export function ContactSection() {
                 <Mail className="h-4 w-4 sm:h-5 sm:w-5 text-primary mt-1 flex-shrink-0" />
                 <div>
                   <h3 className="font-semibold text-sm sm:text-base">Email</h3>
+
                   <p className="text-muted-foreground text-sm sm:text-base break-all">
-                    help@floodrelief.pk
-                  </p>
-                  <p className="text-muted-foreground text-sm sm:text-base break-all">
-                    info@rev9solutions.com
+                    contact@rev9solutions.com
                   </p>
                 </div>
               </div>
