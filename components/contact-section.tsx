@@ -40,7 +40,7 @@ export function ContactSection() {
                 <div>
                   <h3 className="font-semibold text-sm sm:text-base">Phone</h3>
                   <p className="text-muted-foreground text-sm sm:text-base">
-                    +92 XXX XXXXXXX
+                    +92 3315517641
                   </p>
                 </div>
               </div>
