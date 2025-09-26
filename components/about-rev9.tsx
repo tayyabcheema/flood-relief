@@ -1,3 +1,5 @@
+"use client";
+
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Code, Heart, Users, ExternalLink } from "lucide-react";
@@ -66,6 +68,9 @@ export function AboutRev9() {
               <Button
                 variant="outline"
                 className="w-full sm:w-auto bg-transparent text-sm sm:text-base"
+                onClick={() =>
+                  window.open("https://rev9solutions.com/", "_blank")
+                }
               >
                 Learn more about Rev9 Solutions
                 <ExternalLink className="ml-2 h-4 w-4" />
